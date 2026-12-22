@@ -16,6 +16,14 @@ Here you can find my side works, tests, experiments and study materials.
 </td>
 </tr>
 <tr>
+<td width="240"><a href="https://www.alilab.it/"><img src="assets/odle.jpg" width="220" alt="Odle live panorama: the Odle peaks and a mountain hut on a summer evening, in winter, under snowfall and at night"></a></td>
+<td>
+
+**[Odle live panorama](https://www.alilab.it/)**, an [open source](https://github.com/alirux/odle-live-panorama) photographic view of the Odle peaks under a live sky. Sun, Moon, planets, stars and the ISS follow the real time, winter brings snow, and people and animals come to the mountain hut. Also available as a macOS screen saver and dynamic wallpapers.
+
+</td>
+</tr>
+<tr>
 <td width="240"><a href="https://alirux.github.io/"><img src="assets/lirux.jpg" width="220" alt="Home Page di Lirux: a stylized sunset scene of the Odle mountains with a lit cabin and grazing cow"></a></td>
 <td>
 
